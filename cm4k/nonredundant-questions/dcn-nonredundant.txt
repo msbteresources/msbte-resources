@@ -1,0 +1,64 @@
+Unit I: Fundamentals
+
+[2] Enlist four basic characteristics of an efficient data communication system.
+[4] Explain the data communication process and its components (transmitter, receiver, medium, message, protocol) with a diagram.
+[4] Define protocol, standard and bandwidth. Explain the role of standards and name the main standards organizations.
+[4] Define data transmission rate, bit rate (bps) and baud rate. If the bit rate is 2000 and each signal element carries five bits, find the baud rate.
+[4] Explain simplex, half-duplex and full-duplex modes with diagrams. State two advantages and two disadvantages of full-duplex.
+[4] Compare analog and digital signals on representation, bandwidth, data storage and applications.
+[4] Explain amplitude, frequency, wavelength and phase with diagrams, units and the wavelength formula.
+[6] Explain analog and digital transmission, including analog-to-digital and digital-to-analog conversion.
+[6] Define a computer network and state its need, applications and benefits.
+[6] Classify networks by geographical area and transmission technology. Explain LAN, MAN and WAN with diagrams and compare them on six points, including geographical scope, speed, example and cost.
+
+Unit II: Transmission media and switching
+
+[6] Draw a twisted pair cable, state its types, and give the steps to prepare straight and crossover cables.
+[4] Explain coaxial and fiber-optic cables with labelled diagrams.
+[6] List four unguided media. Explain radio waves, microwaves and infrared with sketches and characteristics.
+[4] Explain satellite communication with uplink, downlink and a diagram.
+[4] Explain line-of-sight, point-to-point and broadcast transmission. State four disadvantages of line-of-sight.
+[6] Explain multiplexing, including FDM and TDM with sketches. Explain the two types of TDM and state two TDM applications.
+[6] Explain and compare circuit switching and packet switching with diagrams. Include the three phases of connection-oriented packet switching, and two advantages and two disadvantages of packet switching.
+
+Unit III: Errors and standards
+
+[4] List the types of errors and explain single-bit and burst errors with examples.
+[4] Explain Forward Error Correction with a diagram and compare it with retransmission.
+[4] Explain framing, including fixed-size and variable-size framing.
+[6] Explain repetition codes, parity bits, LRC and checksum with examples.
+[6] Explain CRC, then calculate it for frame 11000 with generator X³ + X + 1 and write the transmitted frame.
+[4] Explain Hamming code for error detection and correction.
+[6] Explain the three types of ARQ with sketches.
+[6] List four IEEE 802.x standards. Explain the 802.11 architecture and the characteristics of its layers.
+[4] Compare the features of 802.11, 802.11a, b, g, n and p.
+[6] Explain Bluetooth architecture, piconet and scatternet with diagrams, and how a Bluetooth environment is created.
+[4] Compare 3G, 4G and 5G on data speed, technology, standard and services.
+
+Unit IV: Network models
+
+[6] Draw and explain the OSI model, the functions of all seven layers, and encapsulation. Name the layer associated with transmission media.
+[6] Explain the functions of each TCP/IP layer and compare TCP/IP with OSI.
+[4] List the protocols used at each OSI layer, including at least four application layer protocols.
+[4] Explain SLIP and PPP.
+[4] Explain the IP functions: logical addressing, packet routing, fragmentation and decapsulation.
+[6] Explain ARP, RARP and ICMP.
+[6] Explain TCP and UDP with a diagram, state two advantages of each, and compare them.
+[6] Explain FTP, HTTP, SMTP and TELNET. List four FTP commands.
+[6] Explain BOOTP and DHCP, the three DHCP allocation methods and two DHCP features.
+[4] Explain physical, logical and port addresses.
+[6] Explain IP address concept, notation, address space and classes. Identify the class of a given address.
+[6] Explain classful and classless addressing, subnet mask, masking, subnetting and supernetting with examples.
+[6] For 167.55.21.11/24, find the number of addresses, first address and last address.
+[4] Explain the IPv6 addressing scheme and structure, and compare it with IPv4.
+[6] Describe with sketches the procedure to configure each TCP/IP service: DHCP, FTP, HTTP and TELNET.
+
+Unit V: Topologies and devices
+
+[2] State four requirements of the network computing model for sharing resources and information.
+[6] Compare peer-to-peer and client-server models on type, service, resource sharing, security, performance, reliability and communication type.
+[6] Define topology and its selection criteria. Explain and compare star, ring, mesh, tree and hybrid topologies with diagrams.
+[4] Select a topology and devices for a lab with 10 hosts and a wireless printer. Draw a star layout and list all components.
+[6] Explain switch, hub, router, repeater, bridge, gateway and modem. Compare hub and switch on layer, port, device type and speed, and state when to use each device.
+[4] Explain store-and-forward and cut-through switching.
+[6] Describe with sketches the procedure to configure each networking device: switch, router, bridge, repeater, gateway and modem.

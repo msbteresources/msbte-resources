@@ -1,0 +1,26 @@
+I am attaching past question papers and the official syllabus for one course.
+Produce a non-redundant question bank covering 100% of the theory syllabus
+and every past paper question. Exclude lab practicals.
+
+Process:
+1. Extract every question from every paper as [marks] : question, keeping the
+   original wording. Where marks are per section, divide the section total by
+   the number of questions to attempt. Verify the count paper by paper.
+2. Merge questions whose answers are the same, overlap, or are subsets of
+   one another. A merged question must keep every requirement of the
+   originals: diagrams, examples, parameters, numbers and counts.
+3. List every theory topic, subtopic and theory learning outcome in the
+   syllabus. Add or extend questions until each one is explicitly asked for.
+4. Where an outcome refers to a "given" service, device or technique, the
+   question must require all the options, not any one of them.
+5. Check in both directions: every past paper question against the final
+   list, and every syllabus item against the final list. Fix all gaps before
+   reporting coverage. State the limits of any coverage claim.
+
+Output:
+- One continuously numbered list, grouped by syllabus unit.
+- Format: [marks] question
+- Marks for merged or new questions are estimates; say so.
+- No commentary inside the list.
+
+Be factual and concise. Do not agree with me just to agree.

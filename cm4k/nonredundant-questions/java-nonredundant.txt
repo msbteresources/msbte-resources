@@ -1,0 +1,76 @@
+Unit I: Basic Syntactical Constructs
+1.  [~2] List any four features of Java.
+2.  [~4] Explain the Java programming environment: JDK, JRE, JVM, PATH and CLASSPATH setup, and the steps and commands to compile and run a program.
+3.  [~6] Define class and object, with an example. Write a program that defines a class, creates objects and accesses its data members and methods.
+4.  [~4] List all types of Java tokens (keywords, identifiers, literals, operators, separators) and describe the characteristics of each with examples.
+5.  [~6] Explain data types in Java with examples. Describe the concepts of variables, constants, symbolic constants and scope of variables, with examples.
+6.  [~4] Define type casting. List and explain its types with examples.
+7.  [~6] Explain all types of operators and expressions (arithmetic, relational, logical, assignment, increment/decrement, conditional, bitwise, instanceof, dot), including precedence and associativity. Write a program to demonstrate the use of operators and evaluate expressions.
+8.  [~6] Explain all decision-making statements (if, if-else, nested if, else-if ladder, switch) and write a program demonstrating each.
+9.  [~4] Explain the for, while and do-while loops and write a program demonstrating each.
+10.  [~6] Explain one-dimensional and two-dimensional arrays with a program. Differentiate between Vector and array (any two points).
+11.  [6] Write a program to implement the following: i) Accept string from user. ii) Display position of “is” in the string. iii) Display substring from position 4 to 9. iv) Display character at the position 5. v) Display the string in upper case. vi) Reverse the string and display it.
+12.  [~4] Differentiate between the String and StringBuffer classes. Write a program demonstrating methods of StringBuffer.
+13.  [6] Write a program to implement the following: i) Create vector and add 2 Integer, 2 Double and 1 Float objects. ii) Add string object to 3rd position. iii) Remove element specified by user. iv) Display all elements in vector. v) Remove all elements from vector. vi) Display capacity of vector.
+14.  [~4] List the wrapper classes. Write programs to convert primitives into objects and objects into primitives.
+15.  [~6] Explain constructor and its types (default, parameterized, copy) with examples. Demonstrate constructor overloading.
+16.  [~4] Explain method overloading and nesting of methods with a program.
+17.  [~4] Explain command line arguments with a program.
+18.  [~4] Explain the garbage collection concept in Java, including the roles of gc() and finalize().
+19.  [~4] Explain visibility control with public, private, protected and default access, with examples. State the status of “private protected” in current Java.
+Unit II: Inheritance, Interface and Packages
+20.  [~6] Describe inheritance in Java with a simple diagram. Explain single, multilevel and hierarchical inheritance, each with a diagram and a program.
+21.  [~6] Explain method overriding with a suitable example. Differentiate between overloading and overriding with examples. State two uses of the super keyword, with examples.
+22.  [~6] Explain the uses of the final keyword (variable, method, class) with examples. Explain final with respect to inheritance and describe how a final method differs from an abstract method.
+23.  [~4] Explain abstract methods and abstract classes with a program.
+24.  [~6] Write a program to demonstrate the use of an interface: define it, implement it, access its variables and methods, and extend one interface from another.
+25.  [6] Write a program to implement the following: interface Exam (Sports_wt = 20) and class Student (rollNo, name, mark1, mark2, mark3) are both inherited by class Result (calPercentage(), display()), where Result extends Student and implements Exam.
+26.  [~4] Define package. List the types of Java packages and explain any two. State the rules for naming a package.
+27.  [~6] Explain the process to create a user-defined package, add classes and interfaces to it, and access it using the import statement. Write a program demonstrating the creation and usage of the package.
+28.  [2] Define static import. Give its syntax.
+Unit III: Exception Handling and Multithreading
+29.  [~4] Define error and exception in Java. State the types of errors and list the types of exceptions. Distinguish errors from exceptions with examples.
+30.  [~6] Explain try, catch (including multiple catch blocks), finally, throw and throws with examples.
+31.  [~6] List built-in exceptions. Write a program that handles ArithmeticException, ArrayIndexOutOfBoundsException, NumberFormatException and NullPointerException.
+32.  [~6] What are custom exceptions? Write a simple custom exception class. Write programs to (i) throw “NomatchException” if the string entered by the user is not “India”; (ii) accept age from the user and throw an exception if age is less than 18.
+33.  [~4] Describe creating a thread by extending the Thread class and by implementing the Runnable interface, with one example of each.
+34.  [4] Write a program to create two threads. Thread A should print even numbers from 1 to 50 and thread B should print odd numbers from 1 to 50. Each thread should relinquish control to the other frequently.
+35.  [~6] Describe the life cycle of a thread and all its states with a neat diagram, showing the methods that cause each transition.
+36.  [~6] Explain the thread methods start(), run(), sleep(), yield(), join(), wait(), notify() and isAlive() with a program. State the status of suspend(), resume() and stop(). Explain thread exceptions.
+37.  [~4] Explain thread priority, its constants and the methods setPriority() and getPriority(), with an example.
+38.  [~4] Define synchronization with respect to threads. Explain synchronized methods and blocks with an example.
+Unit IV: Event Handling with AWT and Swing
+39.  [~4] Explain Component, Container, Window, Frame and Panel with a hierarchy diagram.
+40.  [~6] Write the steps to develop a GUI using AWT components with a Frame. Write a program demonstrating Label, Button, Checkbox, CheckboxGroup, TextField and TextArea.
+41.  [~8] Define layout managers. List and explain FlowLayout, BorderLayout, GridLayout and GridBagLayout, with a program demonstrating each.
+42.  [~6] Write the steps to create menus and dialog boxes. Write a program with a MenuBar, Menus, MenuItems, a submenu and a FileDialog for opening and saving.
+43.  [~4] List the features of Swing. Differentiate between AWT and Swing (any four points).
+44.  [~6] Write a Swing program demonstrating ImageIcon, JLabel, JTextField, JButton, JCheckBox and JRadioButton.
+45.  [~4] Write a program to create a JFrame with a JComboBox listing five states. Display the selected item in a JTextField.
+46.  [~6] Write a program to create a JFrame containing a JTable that lists the empno, ename and salary of five employees.
+47.  [6] Write a program to display folder structure of computer using JTree.
+48.  [~6] State the steps to build a GUI with advanced Swing components. Write a program demonstrating tabbed panes, scroll panes, a progress bar and tool tips.
+49.  [~6] Define event and listener. Explain the concept of event-driven programming and the delegation event model (event sources and listeners) with an example.
+50.  [~8] Explain the classes ActionEvent, ItemEvent, KeyEvent, MouseEvent and TextEvent, and the interfaces ActionListener, ItemListener, KeyListener, MouseListener, MouseMotionListener and TextListener, with their methods and event sources.
+51.  [~6] Write a program using Frame, Label, TextField and Button to create a login form. When the user clicks the button, display a login successful or unsuccessful message.
+52.  [~6] Write a program using JTextField, JLabel, JButton and GridLayout that accepts two numbers in text fields and displays their sum. Also display their product in a third text field when the user checks a “Multiply” check button.
+53.  [4] Write a program to use keylistener to display characters entered by user.
+54.  [~4] Write a program that handles mouse events using MouseListener and MouseMotionListener.
+55.  [~4] Write a program that handles item events using ItemListener and text events using TextListener.
+56.  [4] Write a program to change the background colour of applet to red when user clicks the ‘Change color’ button.
+Unit V: Basics of Network Programming
+57.  [~6] Give an overview of sockets: client/server model, reserved sockets, proxy servers and Internet addressing. Define proxy server and reserved socket.
+58.  [4] Differentiate between TCP and UDP.
+59.  [~4] List and briefly explain the networking classes and interfaces of the java.net package.
+60.  [~6] Explain the InetAddress class: factory methods and instance methods. Write any two static methods with syntax and use. Write a program to retrieve the host name and IP address using InetAddress.
+61.  [~6] Explain ServerSocket and Socket. Write a TCP client-server program in which the client sends a number, the server checks whether it is even or odd and sends a response, and the client displays the output.
+62.  [~6] Explain DatagramSocket and DatagramPacket. Write a program using UDP communication for login authentication.
+63.  [~8] Explain the URL and URLConnection classes, including any four methods of URLConnection with examples. Write a program that accepts a URL from the user (test with “http://www.google.com”), displays its protocol, host, port and file, and retrieves its date, content type and content.
+Unit VI: Interacting with Database
+64.  [~2] State what JDBC and ODBC are.
+65.  [~6] Explain JDBC architecture with diagrams, covering both the two-tier and three-tier models.
+66.  [~8] List the types of JDBC drivers. Explain all four with diagrams and state the environment in which each is appropriate.
+67.  [~6] Explain, with an example, the steps to establish database connectivity (for example with MySQL), using Class.forName() of class Class, DriverManager and the Connection interface. State the main connectivity methods.
+68.  [~6] Explain the Statement and PreparedStatement interfaces. Write any four methods of Statement. Differentiate between Statement and PreparedStatement (any two points).
+69.  [~6] Explain the ResultSet interface and its navigation and getter methods, with an example.
+70.  [~8] Write JDBC programs using PreparedStatement to fetch and display: (i) all students with percentage greater than 75 from Student (rollno, sname, branchcode, perc); (ii) all employees of deptno 10 from employee (eno, ename, salary, deptno).
