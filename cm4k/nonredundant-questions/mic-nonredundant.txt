@@ -1,0 +1,74 @@
+Unit I: 8086 - 16 Bit Microprocessor
+
+1. [2] List any four salient features of the 8086 microprocessor.
+2. [6] Draw the functional block diagram of 8086 with all labels and explain the functions of the Bus Interface Unit and the Execution Unit.
+3. [4] Explain the concept of pipelining in the 8086 microprocessor with a neat diagram.
+4. [6] Explain the register organization of 8086 with a diagram and state the function of every register: AX, BX, CX, DX (with their 8-bit halves), Stack Pointer (SP), Base Pointer (BP), SI, DI, CS, DS, SS, ES and IP. Define SP and BP.
+5. [4] Draw and explain the flag register of 8086, including every status and control flag.
+6. [6] Draw the pin diagram of 8086 and state the functions of the pins common to both modes: AD15-AD0, A19/S6-A16/S3, BHE/S7, RD, READY, INTR, TEST, NMI, RESET, CLK, MN/MX, Vcc and GND.
+7. [6] State the functions of the minimum mode pins of 8086: M/IO, WR, INTA, ALE, DT/R, DEN, HOLD and HLDA.
+8. [4] State the functions of the maximum mode pins of 8086: S0, S1, S2, RQ/GT0, RQ/GT1, LOCK, QS1 and QS0.
+9. [4] Differentiate between minimum mode and maximum mode of 8086 (four points).
+10. [6] Explain the concept of memory segmentation in 8086 in detail with a neat diagram and list its advantages.
+11. [6] Define logical address and effective address. Describe how the 20-bit physical address is generated in 8086, with the default segment:offset register combinations and an example. Calculate the physical address for (i) CS = 2135H, IP = 3478H and (ii) CS = 15ACH, IP = 8B21H.
+
+Unit II: The Art of Assembly Language Programming
+
+12. [6] Enlist and explain the program development steps for writing an assembly language program: problem definition, algorithm, flowchart, initialization checklist, choosing instructions and converting the algorithm into assembly language.
+13. [4] Write the steps to develop an assembly language program for adding a series of five 8-bit numbers: problem definition, algorithm, flowchart, initialization checklist, instructions chosen and code.
+14. [6] Explain the assembly language program development tools (editor, assembler, linker and debugger), and describe the steps to execute a program, naming the file produced at each step.
+15. [4] Explain the debugger commands used to display and modify registers and memory, assemble, unassemble, single-step (trace and proceed) and run a program. Describe how you would use them to locate and correct an error in a program.
+16. [2] State the function of assembler directives.
+17. [2] Describe symbol, variable and constant in 8086 assembly language.
+18. [6] Explain the following data definition and data control directives with an example of each: DB, DW, DD, DQ, DT, DUP, EQU, ORG, EVEN, PTR, OFFSET, LENGTH, SIZE and TYPE.
+19. [6] Explain the following program organisation directives with an example of each: SEGMENT, ENDS, ASSUME, END, PROC, ENDP, NEAR, FAR, MACRO, ENDM, INCLUDE, PUBLIC, EXTRN and GLOBAL.
+
+Unit III: Instruction Set of 8086 Microprocessor
+
+20. [4] Explain the machine language instruction format of 8086 with a diagram (opcode, D, W, MOD, REG, R/M, displacement and immediate data).
+21. [4] State the minimum and maximum length of an 8086 instruction. Determine the length in bytes of MOV AX, BX; MOV AL, 46H; MOV BX, [1234H] and MOV AX, 1234H, giving reasons.
+22. [6] List the addressing modes of 8086 and explain each with a suitable example (immediate, register, direct, register indirect, based, indexed, based indexed, based indexed with displacement, string, I/O port, relative and implied).
+23. [6] Identify the addressing mode of each instruction: (i) MOV AL, 46H (ii) MOV AL, 50H (iii) MOV BX, [1234H] (iv) MOV AX, [1234H] (v) ADD AX, BX (vi) SUB AX, BX (vii) MOV AL, BL (viii) MOV AL, [SI] (ix) ADD AL, [BX][SI] (x) MOV AX, 60H[BX][SI] (xi) NOP.
+24. [2] List the different groups of instructions in the instruction set of 8086.
+25. [6] Explain the data transfer instructions with examples: MOV, PUSH, POP, XCHG, XLAT, IN, OUT, LEA, LDS, LES, LAHF, SAHF, PUSHF and POPF.
+26. [6] Explain the addition, subtraction, comparison and decimal/ASCII adjust instructions with examples: ADD, ADC, INC, SUB, SBB, DEC, NEG, CMP, DAA, DAS, AAA and AAS.
+27. [6] Explain the multiplication, division and sign extension instructions with examples: MUL, IMUL, DIV, IDIV, AAM, AAD, CBW and CWD. Compare MUL and IMUL (two points).
+28. [6] Explain the logical, shift and rotate instructions with examples: AND, OR, XOR, NOT, TEST, SHL/SAL, SHR, SAR, ROL, ROR, RCL and RCR.
+29. [4] Explain the flag manipulation instructions STC, CLC, CMC, STD, CLD, STI and CLI, and state the use of STC and CMC.
+30. [6] List and explain the string instructions of 8086 with suitable examples: MOVSB/MOVSW, CMPSB/CMPSW, SCASB/SCASW, LODSB/LODSW, STOSB/STOSW and the prefixes REP, REPE/REPZ and REPNE/REPNZ.
+31. [6] Explain the program control transfer instructions with examples: JMP, all conditional jumps, LOOP, LOOPE/LOOPZ, LOOPNE/LOOPNZ, JCXZ, CALL, RET, INT, INTO and IRET.
+32. [4] Explain the process control instructions HLT, WAIT, ESC, LOCK and NOP.
+33. [4] Write 8086 instructions to: (i) move 1234H into the DS register (ii) load the SP register with FF00H (iii) move 3000H into the BX register (iv) MOV 1200H into CS (state whether this is possible) (v) load BP with 0100H.
+34. [6] Write 8086 instructions to: (i) multiply AL by 05H (ii) multiply AL by BL (iii) multiply AX by BL as signed numbers (iv) add AX with BX (v) increment the content of DX by 1 (vi) compare AX with CX (vii) perform signed division of AX by BL (viii) perform signed division of BL and AL.
+35. [4] Write 8086 instructions to: (i) rotate the contents of BX right by 2 bits (ii) rotate the contents of AX left by 4 bits (iii) rotate the contents of AX left by 4 bits through carry.
+
+Unit IV: Assembly Language Programming
+
+36. [4] Describe the models of 8086 assembly language programming and write the program structure using a model.
+37. [4] Explain how counted and conditional loops are implemented in 8086 assembly language using LOOP, DEC with JNZ and compare with conditional jump, with an example of each.
+38. [4] Write ALPs to add two 8-bit numbers and two 16-bit hexadecimal numbers.
+39. [4] Write an ALP to subtract two 8-bit signed numbers.
+40. [4] Write ALPs to multiply two 8-bit signed numbers and two 16-bit unsigned numbers.
+41. [4] Write ALPs to divide two 8-bit unsigned numbers and two signed numbers.
+42. [6] Write ALPs to add, subtract, multiply and divide two 8-bit BCD numbers.
+43. [4] Write an ALP to find the sum of a series of five 8-bit numbers.
+44. [6] Write ALPs to find (i) the largest number in an array of 5 elements and (ii) the smallest number in an array of 10 numbers.
+45. [6] Write ALPs to sort an array of 10 numbers in ascending order and in descending order.
+46. [4] Write an ALP to check whether a given 8-bit number is odd or even.
+47. [4] Write an ALP to check (test) whether a given 8-bit number is positive or negative.
+48. [6] Write ALPs to perform a block transfer of 10 numbers (i) without string instructions and (ii) with string instructions.
+49. [4] Write an ALP to find the length of a string.
+50. [6] Write an ALP to reverse a string. Also draw the flowchart for it.
+51. [6] Write ALPs using string instructions to copy a string, compare two strings and concatenate two strings.
+52. [4] Write an ALP to count the number of 1's and 0's in a 16-bit number.
+
+Unit V: Procedure and Macro
+
+53. [4] Define a procedure and write its syntax. Explain how a procedure is defined and called, using the PROC, ENDP, CALL and RET instructions/directives.
+54. [4] Compare NEAR and FAR CALL (any four points).
+55. [4] Describe re-entrant and recursive procedures with diagrams and examples.
+56. [6] Explain the parameter passing methods in procedures (registers, memory, pointers and stack) with an example of each, and state when each is appropriate.
+57. [6] Write an assembly language program to solve P = X² + Y² using a procedure (X and Y are 8-bit numbers).
+58. [4] Define a macro and explain it with a suitable example, using the MACRO and ENDM directives and a macro with parameters.
+59. [6] Write an ALP for Z = (P + Q) * (R + S) using a macro.
+60. [4] Compare procedures and macros (at least four points, covering definition, invocation, code size, speed, stack use and parameter passing).
